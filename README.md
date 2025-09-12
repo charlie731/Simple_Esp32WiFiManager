@@ -11,7 +11,7 @@ Para subir los archivos de la carpeta `data/` (HTML, CSS, JS, etc.) a la memoria
 
 Tutorial detallado con imágenes: [Random Nerd Tutorials](https://randomnerdtutorials.com/arduino-ide-2-install-esp32-littlefs/)
 
-### Pasos para Windows, Linux o macOS (Arduino IDE 2.x)
+### Pasos para Windows (Arduino IDE 2.x)
 
 1. Descargá el archivo `.vsix` del plugin desde la página del tutorial de [Random Nerd Tutorials]
 2. **Windows:** Localizá la carpeta de plugins de Arduino IDE.
@@ -24,39 +24,39 @@ Tutorial detallado con imágenes: [Random Nerd Tutorials](https://randomnerdtuto
 7. Cerrá el Serial Monitor antes de subir para evitar conflictos.
 8. El plugin subirá automáticamente todos los archivos de la carpeta `data/` a la memoria LittleFS del ESP32.
 
+### Pasos para Linux o macOS (Arduino IDE 2.x)
 
-
-11. Descargá el archivo `.vsix` del plugin desde la página del tutorial de [Random Nerd Tutorials]
-22. **Linux/macOS:** Localizá la carpeta de plugins de Arduino IDE.
+9. Descargá el archivo `.vsix` del plugin desde la página del tutorial de [Random Nerd Tutorials]
+10. **Linux/macOS:** Localizá la carpeta de plugins de Arduino IDE.
    * Linux/macOS: `~/.arduinoIDE/plugins/`
-33. Mové el archivo `.vsix` a esa carpeta.
-44. Reiniciá Arduino IDE.
-55. Abrí el **Command Palette**:   
+11. Mové el archivo `.vsix` a esa carpeta.
+12. Reiniciá Arduino IDE.
+13. Abrí el **Command Palette**:   
    * macOS: `⌘+Shift+P`
-66. Seleccioná **Upload LittleFS to Pico/ESP8266/ESP32**.
-77. Cerrá el Serial Monitor antes de subir para evitar conflictos.
-88. El plugin subirá automáticamente todos los archivos de la carpeta `data/` a la memoria LittleFS del ESP32.
+14. Seleccioná **Upload LittleFS to Pico/ESP8266/ESP32**.
+15. Cerrá el Serial Monitor antes de subir para evitar conflictos.
+16. El plugin subirá automáticamente todos los archivos de la carpeta `data/` a la memoria LittleFS del ESP32.
 
 ---
 
 ## 2) Despues instalamos las librerías para trabajar con la carpeta "data" que despues crearemos. 
 
-# ESPAsyncWebServer by ESP32Async
-# AsyncTCP by ESP32Async
+* ESPAsyncWebServer by ESP32Async
+* AsyncTCP by ESP32Async
 
 1. Instala las liberias desde Arduino: 
-# **Async TCP Library for ESP32** AsyncTCP -> **by ESP32 Async** (#include <AsyncTCP.h>)
 
-# **Async Web Server for ESP32** ESPAsyncWebServer -> **by ESP32 Async** (#include <ESPAsyncWebServer.h>) 
+* Async TCP Library for ESP32** AsyncTCP -> **by ESP32 Async** (#include <AsyncTCP.h>)
+* Async Web Server for ESP32** ESPAsyncWebServer -> **by ESP32 Async** (#include <ESPAsyncWebServer.h>) 
 
 2. Ó descarga desde los repositorios e instala el archivo .zip
-  * Async TCP Library for ESP32*
-  https://github.com/ESP32Async/AsyncTCP.git
-  `https://github.com/ESP32Async/AsyncTCP/archive/refs/heads/main.zip`.
+  # Async TCP Library for ESP32*
+  * https://github.com/ESP32Async/AsyncTCP.git
+  * `https://github.com/ESP32Async/AsyncTCP/archive/refs/heads/main.zip`.
 
-  * Async Web Server for ESP32*
-  https://github.com/ESP32Async/ESPAsyncWebServer.git
-  `https://github.com/ESP32Async/ESPAsyncWebServer/archive/refs/heads/main.zip`.
+  # Async Web Server for ESP32*
+  * https://github.com/ESP32Async/ESPAsyncWebServer.git
+  * `https://github.com/ESP32Async/ESPAsyncWebServer/archive/refs/heads/main.zip`.
 
 
 3. Reiniciá Arduino IDE para que reconozca la nueva librería.
@@ -134,6 +134,7 @@ https://randomnerdtutorials.com/esp32-web-server-littlefs/#more-170074
 
 ---
 
-### Info
+### 7) Info
 
-Carlos Jimeno Lorenzo
+* exzelente@gmail.com
+# Carlos Jimeno Lorenzo
