@@ -136,5 +136,5 @@ https://randomnerdtutorials.com/esp32-web-server-littlefs/#more-170074
 
 ### 7) Info
 
-* exzelente@gmail.com
-# Carlos Jimeno Lorenzo
+* exzelente@gmail.com 
+* Carlos Jimeno Lorenzo 
