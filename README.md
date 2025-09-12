@@ -41,21 +41,20 @@ Tutorial detallado con imágenes: [Random Nerd Tutorials](https://randomnerdtuto
 
 ## 2) Despues instalamos las librerías para trabajar con la carpeta "data" que despues crearemos. 
 
-Installing Libraries
-Async Web Server Libraries
-We’ll build the web server using the following libraries:
+# ESPAsyncWebServer by ESP32Async
+# AsyncTCP by ESP32Async
 
-ESPAsyncWebServer by ESP32Async
-AsyncTCP by ESP32Async
 1. Instala las liberias desde Arduino: 
-**Async TCP Library for ESP32** AsyncTCP -> **by ESP32 Async** (#include <AsyncTCP.h>)
-**Async Web Server for ESP32** ESPAsyncWebServer -> **by ESP32 Async** (#include <ESPAsyncWebServer.h>) 
+# **Async TCP Library for ESP32** AsyncTCP -> **by ESP32 Async** (#include <AsyncTCP.h>)
+
+# **Async Web Server for ESP32** ESPAsyncWebServer -> **by ESP32 Async** (#include <ESPAsyncWebServer.h>) 
 
 2. Ó descarga desde los repositorios e instala el archivo .zip
-  **Async TCP Library for ESP32**
+  * Async TCP Library for ESP32*
   https://github.com/ESP32Async/AsyncTCP.git
   `https://github.com/ESP32Async/AsyncTCP/archive/refs/heads/main.zip`.
-  **Async Web Server for ESP32**
+
+  * Async Web Server for ESP32*
   https://github.com/ESP32Async/ESPAsyncWebServer.git
   `https://github.com/ESP32Async/ESPAsyncWebServer/archive/refs/heads/main.zip`.
 
@@ -81,135 +80,7 @@ Sube los archivos a la memoria del ESP32 usando **LittleFS Uploader**. siguiendo
 Estos son los archivos... que tienen que estar dentro de la carpeta "data"
 
 ### wifimanager.html ###
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="UTF-8">
-  <title>WiFi Manager ESP32</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background: #f4f4f9;
-      margin: 0;
-      padding: 0;
-    }
-    h2 {
-      background: #4CAF50;
-      color: white;
-      padding: 15px;
-      margin: 0;
-    }
-    form {
-      background: white;
-      padding: 20px;
-      margin: 20px auto;
-      width: 90%;
-      max-width: 420px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-    label {
-      display: block;
-      margin: 10px 0 5px;
-      text-align: left;
-    }
-    input, select {
-      width: 100%;
-      padding: 10px;
-      margin-bottom: 15px;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-    }
-    button {
-      background: #4CAF50;
-      color: white;
-      border: none;
-      padding: 12px;
-      width: 100%;
-      border-radius: 5px;
-      font-size: 16px;
-      cursor: pointer;
-    }
-    button:hover {
-      background: #45a049;
-    }
-    .ip-fields {
-      display: none;
-    }
-  </style>
-  <script>
-    function toggleIPMode() {
-      let mode = document.getElementById("ipmode").value;
-      let fields = document.getElementById("ip-fields");
-      if (mode === "static") {
-        fields.style.display = "block";
-      } else {
-        fields.style.display = "none";
-      }
-    }
-  </script>
-</head>
-<body>
-  <h2>Configuración WiFi ESP32</h2>
-  <form action="/" method="POST">
-    <label for="ssid">SSID:</label>
-    <input type="text" id="ssid" name="ssid" required>
-
-    <label for="pass">Contraseña:</label>
-    <input type="password" id="pass" name="pass">
-
-    <label for="ipmode">Modo de IP:</label>
-    <select id="ipmode" name="ipmode" onchange="toggleIPMode()">
-      <option value="dhcp">Automática (DHCP)</option>
-      <option value="static">Fija (Manual)</option>
-    </select>
-
-    <div id="ip-fields" class="ip-fields">
-      <label for="ip">IP estática:</label>
-      <input type="text" id="ip" name="ip" placeholder="Ej: 192.168.1.50">
-
-      <label for="gateway">Gateway:</label>
-      <input type="text" id="gateway" name="gateway" placeholder="Ej: 192.168.1.1">
-    </div>
-
-    <button type="submit">Guardar y Reiniciar</button>
-  </form>
-</body>
-</html>
-
-
-
 ### index.html ###
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>ESP WEB SERVER</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
-  </head>
-  <body>
-    <div class="topnav">
-      <h1>ESP WEB SERVER</h1>
-    </div>
-    <div class="content">
-      <div class="card-grid">
-        <div class="card">
-          <p class="card-title"><i class="fas fa-lightbulb"></i> GPIO 2</p>
-          <p>
-            <a href="on"><button class="button-on">ON</button></a>
-            <a href="off"><button class="button-off">OFF</button></a>
-          </p>
-          <p class="state">State: %STATE%</p>
-        </div>
-      </div>
-    </div>
-  </body>
-</html>
-
----
 
 ## 4) Uso básico
 
